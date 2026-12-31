@@ -14,9 +14,9 @@ The project follows the usual fork and pull request workflow.
 <!-- docs:faq:ddade0bb -->
 ## FAQ
 
-Most setup problems come from a missing runtime or an outdated dependency cache.
+Some frequent issues and their usual causes.
 
-- Results differ from CI: align the toolchain versions.
-- The service exits immediately: read the first error in the log.
-- Requests time out: check the upstream address and credentials.
+- The build fails: confirm the required runtime version is installed.
+- Unexpected behavior: compare against a clean checkout.
+- The service does not start: check the configuration and the log output.
 <!-- /docs:faq:ddade0bb -->
